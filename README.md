@@ -8,7 +8,6 @@ This project focuses on analysing the historical stock market data of IndiGo (In
 ## Dataset
 - **Company:** IndiGo (InterGlobe Aviation)
 - **Dataset Period:** November 2021 – November 2026
-- **Data Format:** CSV
 - **Records:** 1,252
 - **Features:** 15 original columns
 
